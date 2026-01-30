@@ -22,6 +22,9 @@ pip install -r requirements.txt
 cp .env.example .env
 # Éditer .env avec votre clé Albert API
 
+# Télécharger les données Mediatech
+python3 scripts/download_mediatech.py --output huggingface
+
 # Lancer Jupyter
 jupyter lab
 ```
